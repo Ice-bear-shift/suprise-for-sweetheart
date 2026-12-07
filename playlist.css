@@ -1,0 +1,239 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9e6df;
+  color: #59454a;
+  font-family: 'DM Sans', sans-serif;
+  padding: 25px 15px 40px;
+}
+
+.page {
+  max-width: 720px;
+  margin: auto;
+}
+
+.top-note {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #a77b83;
+  margin: 10px 0 30px;
+}
+
+.playlist-header {
+  text-align: center;
+  padding: 25px 12px 35px;
+}
+
+.tiny-heart {
+  font-size: 35px;
+  color: #c47f91;
+  margin-bottom: 12px;
+}
+
+.playlist-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 8vw, 55px);
+  line-height: 1.15;
+  color: #805b66;
+  font-weight: 500;
+}
+
+.playlist-header p {
+  font-size: 14px;
+  color: #92747b;
+  margin-top: 15px;
+}
+
+.sparkle {
+  display: block;
+  margin-top: 20px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #bd8993;
+}
+
+.songs {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.song-card {
+  background: #fffaf5;
+  border: 1px solid #f0d7d0;
+  border-radius: 22px;
+  padding: 23px;
+  box-shadow: 0 8px 25px rgba(130, 87, 94, 0.07);
+}
+
+.song-number {
+  color: #bd8791;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.song-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: #805b66;
+  font-weight: 500;
+}
+
+.artist {
+  color: #a18488;
+  font-size: 12px;
+  margin-top: 6px;
+  margin-bottom: 18px;
+}
+
+.player {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #f4e6e3;
+  aspect-ratio: 16 / 9;
+}
+
+.player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.song-note {
+  background: #fcefeb;
+  border-left: 3px solid #d9a2a8;
+  border-radius: 5px 12px 12px 5px;
+  padding: 14px 15px;
+  margin-top: 17px;
+  color: #80666c;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 42px 12px 10px;
+  color: #805b66;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+}
+
+.footer-small {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  color: #a18488;
+  margin-top: 9px;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 11px 22px;
+  border: 1px solid #d9a2a8;
+  border-radius: 30px;
+  background: #fffaf5;
+  color: #805b66;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background: #f5deda;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 18px 12px 30px;
+  }
+
+  .song-card {
+    padding: 17px;
+    border-radius: 18px;
+  }
+
+  .song-card h2 {
+    font-size: 23px;
+  }
+
+  .song-note {
+    font-size: 12px;
+  }
+}
+
+.spotify-section {
+  background: #fffaf5;
+  border: 1px solid #f0d7d0;
+  border-radius: 22px;
+  padding: 23px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(130, 87, 94, 0.07);
+}
+
+.spotify-label {
+  color: #bd8791;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.spotify-section h2 {
+  font-family: 'Playfair Display', serif;
+  color: #805b66;
+  font-weight: 500;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.spotify-player {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.spotify-player iframe {
+  display: block;
+  width: 100%;
+  min-height: 500px;
+  border: 0;
+}
+
+.spotify-note {
+  color: #a18488;
+  font-size: 12px;
+  margin-top: 16px;
+}
+
+@media (max-width: 480px) {
+  .spotify-section {
+    padding: 16px;
+  }
+
+  .spotify-section h2 {
+    font-size: 23px;
+  }
+}
+a.next-button {
+  display: inline-block;
+  margin: 22px auto 0;
+  padding: 13px 24px;
+  border: 1px solid #e7c5c4;
+  border-radius: 30px;
+  background: #fce9df;
+  color: #946b78;
+  font-family: inherit;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}

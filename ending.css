@@ -1,0 +1,114 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #fce9df;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.final-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.final-card {
+  width: 100%;
+  max-width: 620px;
+  padding: 55px 45px;
+  text-align: center;
+  background: #fffaf5;
+  border: 1px solid #f1d6ce;
+  border-radius: 25px;
+  box-shadow: 0 12px 35px rgba(130, 87, 94, 0.08);
+}
+
+.final-flowers {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.final-small {
+  color: #bd8791;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.final-card h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 500;
+  color: #805b66;
+  margin-bottom: 22px;
+}
+
+.final-line {
+  width: 55px;
+  height: 1px;
+  background: #d9a9ad;
+  margin: 0 auto 28px;
+}
+
+.final-message {
+  color: #806c70;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.final-sign {
+  margin-top: 30px;
+  color: #b47d89;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 17px;
+}
+
+.bottom-flowers {
+  margin-top: 30px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  .final-page {
+    padding: 30px 15px;
+  }
+
+  .final-card {
+    padding: 40px 23px;
+  }
+
+  .final-card h1 {
+    font-size: 29px;
+  }
+
+  .final-message {
+    font-size: 13px;
+  }
+}
+.restart-button {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 12px 25px;
+  border: 1px solid #e7c5c4;
+  border-radius: 30px;
+  color: #946b78;
+  background: #fce9df;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.restart-button:hover {
+  background: #f4dce0;
+  transform: translateY(-2px);
+}
